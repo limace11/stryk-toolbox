@@ -1,0 +1,40 @@
+[
+  {
+    "prompt": "Give me an overview of my account performance over the last 30 days",
+    "expectTools": ["getAccountOverview"]
+  },
+  {
+    "prompt": "What are my top 5 creatives by ROAS in the last 2 weeks?",
+    "expectTools": ["getTopCreatives"]
+  },
+  {
+    "prompt": "Are any of my creatives showing signs of fatigue?",
+    "expectTools": ["detectCreativeFatigue"]
+  },
+  {
+    "prompt": "Show me the daily spend trend for the last 7 days",
+    "expectTools": ["getSpendTrend"]
+  },
+  {
+    "prompt": "Break down performance by campaign",
+    "expectTools": ["getCampaignBreakdown"]
+  },
+  {
+    "prompt": "List all my active campaigns",
+    "expectTools": ["listCampaigns"]
+  },
+  {
+    "prompt": "How are my video ads performing? Show hook rates and completion rates",
+    "expectTools": ["getVideoPerformance"]
+  },
+  {
+    "prompt": "Search for creatives that mention 'summer' or 'sale'",
+    "expectTools": ["searchCreatives"]
+  },
+  {
+    "prompt": "Compare my top 3 creatives side by side — which one should I scale?"
+  },
+  {
+    "prompt": "What ad sets are performing best? Any targeting insights?"
+  }
+]
